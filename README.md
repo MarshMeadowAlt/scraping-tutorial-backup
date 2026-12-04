@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/scraping-tutorial](https://github.com/MarshMeadow/scraping-tutorial)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 ## Requests based scraping tutorial
 
 
